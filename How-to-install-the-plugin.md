@@ -4,6 +4,5 @@
 
  Then start your server and the plugin is working!
 
- Use the [commands](https://github.com/koningcool/loadallworlds/wiki/Commands) to load all the worlds in your PocketMine
- 
- server
+ Use the [commands](https://github.com/koningcool/loadallworlds/wiki/Commands) to load all the worlds
+ in your PocketMine-MP Server!
