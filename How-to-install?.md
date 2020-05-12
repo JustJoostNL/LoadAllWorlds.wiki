@@ -1,0 +1,1 @@
+Here is a tutorial how to install the plugin
