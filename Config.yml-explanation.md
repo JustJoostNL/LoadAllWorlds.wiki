@@ -6,6 +6,6 @@ If so you need to go to the plugin_data folder and then to the LoadAllWorlds fol
 
 (If the config.yml or the LoadAllWorlds folder is not in the plugin_data folder start and stop the server)
 
-Open the config.yml "load-on-startup" to true
+Open the config.yml and set "load-on-startup" to "true"
 
 When you have done that all worlds will be loaded at startup!
