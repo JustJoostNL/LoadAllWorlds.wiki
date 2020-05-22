@@ -8,4 +8,4 @@ If so you need to go to the plugin_data folder and then to the LoadAllWorlds fol
 
 Open the config.yml and set "load-on-startup" to "true"
 
-When you have done that all worlds will be loaded at startup!
+When you have done that, All worlds will be loaded at startup!
