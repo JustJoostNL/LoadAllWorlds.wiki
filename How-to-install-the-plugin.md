@@ -1,4 +1,4 @@
- Click [Here](https://poggit.pmmp.io/p/LoadAllWorlds/ and then on "Direct Download" to download the plugin!
+ Click [Here](https://poggit.pmmp.io/p/LoadAllWorlds/) and then on "Direct Download" to download the plugin!
 
  After downloading go to your plugins folder and put the .phar in it
 
