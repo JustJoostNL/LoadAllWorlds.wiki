@@ -4,6 +4,4 @@
 
 /loadworlds
 
-/worldloader
-
 /law
